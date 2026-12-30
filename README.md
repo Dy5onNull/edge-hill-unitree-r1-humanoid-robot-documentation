@@ -12,3 +12,5 @@ Overview on the Unitree R1 Humanoid Robo. Exploring Saftey, Operation, Handling,
 - 8. ROS2 Foxy Overview
 - 9. Setting up a Development Overview
 - 10. Unitree Overview 
+
+# Contacts
