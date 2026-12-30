@@ -2,5 +2,9 @@
 Overview on the Unitree R1 Humanoid Robo. Exploring Saftey, Operation, Handling, Onboard Computers, Sensors and the Development Environenment Setup in ROS 2 Foxy for the Edge Hill University Unitree R1 EDA Humanoid Robot.
 
 # Contents
-- Saftey
-- other stuff
+- 1. Basic Health and Saftey
+- 2. Robot Overview
+- 3. Powering on the Robot and Remote
+- 4. The Remote Controller
+- 5. Sensors
+- 6. 
