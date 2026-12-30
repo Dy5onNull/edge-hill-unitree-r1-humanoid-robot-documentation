@@ -14,3 +14,9 @@ Overview on the Unitree R1 Humanoid Robo. Exploring Saftey, Operation, Handling,
 - 10. Unitree Overview 
 
 # Contacts
+
+|   Name    |    Role    |        Email       | 
+|-----------|------------|--------------------|
+| Michael   | Technician | something@edgehill |
+| Swagat    | Lecturer   | Somwthing@edgehill |
+| Jack Carr | Student    | 26211050@edgehill  |
