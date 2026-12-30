@@ -7,4 +7,8 @@ Overview on the Unitree R1 Humanoid Robo. Exploring Saftey, Operation, Handling,
 - 3. Powering on the Robot and Remote
 - 4. The Remote Controller
 - 5. Sensors
-- 6. 
+- 6. Onboard Computer
+- 7. Network Setup
+- 8. ROS2 Foxy Overview
+- 9. Setting up a Development Overview
+- 10. Unitree Overview 
