@@ -91,14 +91,16 @@ c) with both feet on the ground Long press [L2 + A] and the robot will aenter wa
 
 # 4. The Remote Controller
 
-# 5. Sensors
+# 5. Robot Shutdown
 
-# 6. Onboard Computer
+# 6. Sensors
 
-# 7. Network Setup
+# 7. Onboard Computer
 
-# 8. ROS2 Foxy Overview
+# 8. Network Setup
 
-# 9. Setting up a Development Environment
+# 9. ROS2 Foxy Overview
 
-# 10. Unitree Overview
+# 10. Setting up a Development Environment
+
+# 11. Unitree Overview
