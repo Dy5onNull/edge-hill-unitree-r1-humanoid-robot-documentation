@@ -10,13 +10,33 @@ Overview on the Unitree R1 Humanoid Robo. Exploring Saftey, Operation, Handling,
 - 6. Onboard Computer
 - 7. Network Setup
 - 8. ROS2 Foxy Overview
-- 9. Setting up a Development Overview
+- 9. Setting up a Development Environment
 - 10. Unitree Overview 
 
 # Contacts
 
-|   Name    |    Role    |        Email       | 
-|-----------|------------|--------------------|
-| Michael   | Technician | something@edgehill |
-| Swagat    | Lecturer   | Somwthing@edgehill |
-| Jack Carr | Student    | 26211050@edgehill  |
+|   Name                |    Role    |        Email            | 
+|-----------------------|------------|-------------------------|
+| Michael Clayton-Brown | Technician | Brownmic@edgehill.ac.uk |
+| Swagat Kumar          | Lecturer   | Kumars@edgehill.ac.uk   |
+| Jack Carr             | Student    | 26211050@edgehill.ac.uk |
+
+# 1. Basic Health and Saftey
+
+# 2. Robot Overview
+
+# 3. Powering on the Robot and Controller
+
+# 4. The Remote Controller
+
+# 5. Sensors
+
+# 6. Onboard Computer
+
+# 7. Network Setup
+
+# 8. ROS2 Foxy Overview
+
+# 9. Setting up a Development Environment
+
+# 10. Unitree Overview
