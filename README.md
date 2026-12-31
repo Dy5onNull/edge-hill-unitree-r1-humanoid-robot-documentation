@@ -92,6 +92,21 @@ c) with both feet on the ground Long press [L2 + A] and the robot will aenter wa
 # 4. The Remote Controller
 
 # 5. Robot Shutdown
+Before Shutting down the R1 ensure it is in an open space with no obstacles around. 
+
+a) Long Press [L2 + X] on the remote control, the R1 will lie down in the inverse to the startup (Note: DO NOT turn off the standing lock otherwise the R1 Will Fall over).
+
+b) Briefly press, then press and hold the battery power switch for more than 2 seconds to turn the power off. 
+
+c) Lift the Left arm of the R1 and themove the battery in the inverse to the setup by pulling the clips together and pulling the battery out.
+
+d) Finally place the R1 back in its storage space or back onto its stand 
+
+| Step 1: Pinch the clips together | Step 2: Pull out the battery |
+|----------------------------------|------------------------------|
+|<img width="500" height="800" alt="image" src="https://github.com/user-attachments/assets/163df847-5798-4976-8aaa-c41f2d9ce3f9" /> |<img width="500" height="800" alt="image" src="https://github.com/user-attachments/assets/6f22860c-2aeb-4242-a98f-1cf8b2736532" />|
+
+
 
 # 6. Sensors
 
