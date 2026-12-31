@@ -6,12 +6,13 @@ Overview on the Unitree R1 Humanoid Robo. Exploring Saftey, Operation, Handling,
 - 2. Robot Overview 
 - 3. Robot Power on and Startup
 - 4. The Remote Controller
-- 5. Sensors
-- 6. Onboard Computer
-- 7. Network Setup
-- 8. ROS2 Foxy Overview
-- 9. Setting up a Development Environment
-- 10. Unitree Overview 
+- 5. Robot Shutdown
+- 6. Sensors
+- 7. Onboard Computer
+- 8. Network Setup
+- 9. ROS2 Foxy Overview
+- 10. Setting up a Development Environment
+- 11. Unitree Overview 
 
 # Contacts
 
@@ -25,7 +26,7 @@ Overview on the Unitree R1 Humanoid Robo. Exploring Saftey, Operation, Handling,
 
 # 2. Robot Overview
 
-# 3.0 Robot Power on and Startup
+# 3. Robot Power on and Startup
 ## 3.1 Startup from Lying Down
 
 ### 1. Lie the R1 Flat on the Ground
@@ -50,11 +51,43 @@ a) Press the Power Button for approximatley 1 second then press and hold down th
 b) When the DL indicator on the remote is steadily lit the connection to the R1 is Successful. 
 
 ### 4. Standing the Robot up
-a) First press [L2 + UP] to engague standing lock mode (Note: only dissenguage standing lock mode when the robot is lying down otherwise it will be unable to balance and fall over)
+a) First press [L2 + UP] to engague standing lock mode (Note: only dissenguage standing lock mode when the robot is lying down or on its stand otherwise it will be unable to balance and fall over)
 
 b) Long press [L2 + X] and the robot will automatically go from lying down to standing up entering the R1 into standing mode (Note: Again make sure there is nothing around the R1 and you are stood back before transitioning from lying down to standing)
 
 ## 3.2 Startup from Bracket 
+Note: Only proceed with this method if there are 2 people persent to set the R1 up, if you are alone proceed wit hthe startup from a lying down position
+
+### 1. Hang the R1 on the Bracket
+Hang the Unitree R1 onto the bracket (as shown in the bracket setup section), ensuring that the R1 is facing forward with no obstacles around, keeping the limbs in a natural position. Legs hanging straight down and Arms by its side.
+
+### 2. Powering on the R1 
+a) Lift the left arm of the R1 and inserth the battery until a click sound is heard. Ensure that the Latches are correctly seated and securley locked in place.
+
+b) Press the Power Button for approximatley 1 second then press and hold down the power button for more than 2 seconds to power on the R1. 
+
+c) after holding and releasing the power button the chest light will illuminate purple and the voice prompt will say "Startup Complete" indicating that the startup process is c omplete and the R1 has sucessfully powered on.
+
+| Step 1: Insert the Battery | Step 2: Power on and Start |
+|----------------------------|----------------------------|
+|<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/880660ff-096b-4261-942a-ee20b0d24679" />|<img width="850" height="500" alt="image" src="https://github.com/user-attachments/assets/3ee1286f-0474-4227-9b86-88e9b9c56f59" />
+
+### 3. Powering on and connecting the Controller
+a) Press the Power Button for approximatley 1 second then press and hold down the power button for more than 2 seconds to power on the R1 Remote Controller. 
+
+b) When the DL indicator on the remote is steadily lit the connection to the R1 is Successful. 
+
+### 4. Standing the Robot up
+a) First press [L2 + UP] to engague standing lock mode (Note: only dissenguage standing lock mode when the robot is lying down or on its stand otherwise it will be unable to balance and fall over).
+
+b) With both hands support the robot by its waist from the front as shown in the figure below and lift the R1 off of its bracket placing both feet on the floor in a clear area (Note: DO NOT let go of the R1 at this point otherwise it will fall over.
+
+c) with both feet on the ground Long press [L2 + A] and the robot will aenter walking / running mode. You can now let go of the R1 and it will stand by itself.
+
+|How to pick up the R1 from its stand for Standing Startup|
+|---------------------------------------------------------|
+|<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/c3d868a9-b65f-4b1b-bffd-ebfc2c59929d" />|
+
 
 # 4. The Remote Controller
 
