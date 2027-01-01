@@ -91,6 +91,12 @@ c) with both feet on the ground Long press [L2 + A] and the robot will aenter wa
 
 # 4. The Remote Controller
 
+|Button Combinations|   Function   |   Notes   |
+|-------------------|--------------|-----------|
+|A                  |A             |A          |
+
+
+
 # 5. Robot Shutdown
 Before Shutting down the R1 ensure it is in an open space with no obstacles around. 
 
