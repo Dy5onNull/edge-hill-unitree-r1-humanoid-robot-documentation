@@ -13,7 +13,7 @@ Overview on the Unitree R1 Humanoid Robo. Exploring Saftey, Operation, Handling,
 - 9. Network Setup
 - 10. ROS2 Foxy Overview
 - 11. Setting up a Development Environment
-- 12. Unitree Overview 
+- 12. Unitree SDK Overview 
 
 # Contacts
 
@@ -178,4 +178,4 @@ d) Finally place the R1 back in its storage space or back onto its stand
 
 # 11. Setting up a Development Environment
 
-# 12. Unitree Overview
+# 12. Unitree SDK Overview
