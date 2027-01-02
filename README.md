@@ -91,9 +91,39 @@ c) with both feet on the ground Long press [L2 + A] and the robot will aenter wa
 
 # 4. The Remote Controller
 
-|Button Combinations|   Function   |   Notes   |
-|-------------------|--------------|-----------|
-|A                  |A             |A          |
+|    Mode      |   Button Combination   |   Notes    |
+|--------------|------------------------|------------|
+|Zero Moment   | L2 + Y                 |Short Press |
+|Damping       | L2 + B                 |Short Press |
+|Standing Lock | L2 + Up D Pad          |Short Press |
+|Lie <-> Stand | L2 + X                 |Long Press  |
+|Seated Mode   | L2 + Left D pad        |Long Press  |
+
+| Motion Control | Button Combination |     Notes   |
+|----------------|--------------------|-------------|
+|  Running Mode  | R2 + A             | Short Press |
+|   Low Speed    | R2 + Down D Pad    | Short Press |
+|  High Speed    | R2 + Up D Pad      | Short Press |
+| Dance Mode     |Enter Running Mode For Dance mode Features                    | In Dance Mode Double Click Start For EMERGENCY STOP |
+|Kung Fu         | R1 + Select        | Short Press |
+|Dance 1         | R1 + Up D Pad      | Short Press |
+|Dance 2         | R1 + Left D Pad    | Short Press |
+|Dance 3         | R1 + Right D Pad   | Short Press |
+|Jeet Kune Do    | R1 + Down D Pad    | Short Press |
+|Twist           | R2 + Right D Pad   | Short Press |
+
+| Interactions |    Button Combination    |    Notes    |
+|--------------|--------------------------|-------------|
+|Handshake     | Select + A               | Short Press |
+|Wave Hand     | Select + Y               | Short Press |
+|Reject        | Select + X               | Short Press |
+|Face Wave     | Double Press Y           | Short Press |
+|Right Kiss    | Double Press X           | Short Press |
+|Clap          | Double Press A           | Short Press |
+|Right Raise   | Double Presss B          | Short Press | 
+|Flex Left     | Double Press Left D Pad  | Short Press |
+|Flex Right    | Double Press Right D Pad | Short Press |
+|Flex Both Arms| Double Press Up D Pad    | Short Press |
 
 
 
