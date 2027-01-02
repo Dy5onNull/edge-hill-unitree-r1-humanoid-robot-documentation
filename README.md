@@ -91,6 +91,9 @@ c) with both feet on the ground Long press [L2 + A] and the robot will aenter wa
 
 # 4. The Remote Controller
 
+
+## 4.1. Mode Control
+
 |    Mode      |   Button Combination   |   Notes    |
 |--------------|------------------------|------------|
 |Zero Moment   | L2 + Y                 |Short Press |
@@ -98,6 +101,8 @@ c) with both feet on the ground Long press [L2 + A] and the robot will aenter wa
 |Standing Lock | L2 + Up D Pad          |Short Press |
 |Lie <-> Stand | L2 + X                 |Long Press  |
 |Seated Mode   | L2 + Left D pad        |Long Press  |
+
+## 4.2. Motion Control
 
 | Motion Control | Button Combination |     Notes   |
 |----------------|--------------------|-------------|
@@ -111,6 +116,9 @@ c) with both feet on the ground Long press [L2 + A] and the robot will aenter wa
 |Dance 3         | R1 + Right D Pad   | Short Press |
 |Jeet Kune Do    | R1 + Down D Pad    | Short Press |
 |Twist           | R2 + Right D Pad   | Short Press |
+
+
+## 4.3. Interaction Control 
 
 | Interactions |    Button Combination    |    Notes    |
 |--------------|--------------------------|-------------|
