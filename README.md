@@ -5,14 +5,15 @@ Overview on the Unitree R1 Humanoid Robo. Exploring Saftey, Operation, Handling,
 - 1. Basic Health and Saftey
 - 2. Robot Overview 
 - 3. Robot Power on and Startup
-- 4. The Remote Controller
-- 5. Robot Shutdown
-- 6. Sensors
-- 7. Onboard Computer
-- 8. Network Setup
-- 9. ROS2 Foxy Overview
-- 10. Setting up a Development Environment
-- 11. Unitree Overview 
+- 4. Robot Status
+- 5. The Remote Controller
+- 6. Robot Shutdown
+- 7. Sensors
+- 8. Onboard Computer
+- 9. Network Setup
+- 10. ROS2 Foxy Overview
+- 11. Setting up a Development Environment
+- 12. Unitree Overview 
 
 # Contacts
 
@@ -89,27 +90,42 @@ c) with both feet on the ground Long press [L2 + A] and the robot will aenter wa
 |<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/c3d868a9-b65f-4b1b-bffd-ebfc2c59929d" />|
 
 
-# 4. The Remote Controller
+# 4. Robot Status
+
+|      Chest LED Colour     |            Meaning            | Notes |
+|---------------------------|-------------------------------|-------|
+| White Light Steady on     | Normal Opperation and Control |       |
+| Orangle Light Steady on   | Damping Mode                  |       |
+| Yellow Light Steady on    | Debug Mode                    |       |
+| Purple Light Steady on    | Zero Torque Mode              |       |
+| Dark Blue Light Steady on | Prep Mode                     |       |
+| Red Breathing Light       | Abnormal Status               |       |
+| Yellow Breathing Light    | Low Battery                   |       |
 
 
-## 4.1. Mode Control
+# 5. The Remote Controller
 
-|    Mode      |   Button Combination   |   Notes    |
-|--------------|------------------------|------------|
-|Zero Moment   | L2 + Y                 |Short Press |
-|Damping       | L2 + B                 |Short Press |
-|Standing Lock | L2 + Up D Pad          |Short Press |
-|Lie <-> Stand | L2 + X                 |Long Press  |
-|Seated Mode   | L2 + Left D pad        |Long Press  |
 
-## 4.2. Motion Control
+## 5.1. Mode Control
 
-| Motion Control | Button Combination |     Notes   |
-|----------------|--------------------|-------------|
-|  Running Mode  | R2 + A             | Short Press |
-|   Low Speed    | R2 + Down D Pad    | Short Press |
-|  High Speed    | R2 + Up D Pad      | Short Press |
-| Dance Mode     |Enter Running Mode For Dance mode Features                    | In Dance Mode Double Click Start For EMERGENCY STOP |
+|    Mode      |   Button Combination   | Length of Press | Description |
+|--------------|------------------------|-----------------|-------------|
+|Zero Moment   | L2 + Y                 |   Short Press   | All motors of the robot stop active movement, and there is no damping feeling when swinging.|
+|Damping       | L2 + B                 |   Short Press   | All motors of the robot stop active movement, and there is obvious damping feeling when swinging, so they can enter the preparation mode |
+|Standing Lock | L2 + Up D Pad          |   Short Press   |   |
+|Lie <-> Stand | L2 + X                 |   Long Press    |   |
+|Seated Mode   | L2 + Left D pad        |   Long Press    |   |
+|Debug Mode    |                        |                 |  	for underlying development. When you need to use the SDK for development debugging, make sure that R1 has entered debug mode (in damping or zero torque mode, the remote control presses L2+ R2 to enter debug mode) to stop the motion control program from sending instructions, so as to avoid potential instruction collisions. You can press L2+ A to confirm that you have entered debug mode. During commissioning, if there is an emergency, press L2+ B through the remote control to put the equipment into the damping state. |
+|Prepare Mode  |                        |                 | The robot will slowly take the preparation pose before the motion mode within 5 seconds (no balance control) |
+
+## 5.2. Motion Control
+
+| Motion Control | Button Combination | Length of Press | Description |
+|----------------|--------------------|-----------------|-------------|
+|  Running Mode  | R2 + A             | Short Press |The mode of robot movement can be controlled by the remote control|
+|   Low Speed    | R2 + Down D Pad    | Short Press |  |
+|  High Speed    | R2 + Up D Pad      | Short Press |  |
+| Dance Mode     |Enter Running Mode For Dance mode Features     |  | In Dance Mode Double Click Start For EMERGENCY STOP |
 |Kung Fu         | R1 + Select        | Short Press |
 |Dance 1         | R1 + Up D Pad      | Short Press |
 |Dance 2         | R1 + Left D Pad    | Short Press |
@@ -118,24 +134,24 @@ c) with both feet on the ground Long press [L2 + A] and the robot will aenter wa
 |Twist           | R2 + Right D Pad   | Short Press |
 
 
-## 4.3. Interaction Control 
+## 5.3. Interaction Control 
 
-| Interactions |    Button Combination    |    Notes    |
-|--------------|--------------------------|-------------|
-|Handshake     | Select + A               | Short Press |
-|Wave Hand     | Select + Y               | Short Press |
-|Reject        | Select + X               | Short Press |
-|Face Wave     | Double Press Y           | Short Press |
-|Right Kiss    | Double Press X           | Short Press |
-|Clap          | Double Press A           | Short Press |
-|Right Raise   | Double Presss B          | Short Press | 
-|Flex Left     | Double Press Left D Pad  | Short Press |
-|Flex Right    | Double Press Right D Pad | Short Press |
-|Flex Both Arms| Double Press Up D Pad    | Short Press |
+| Interactions |    Button Combination    | Length of Press |   Description   |
+|--------------|--------------------------|-----------------|-----------------|
+|Handshake     | Select + A               |   Short Press   |                 |
+|Wave Hand     | Select + Y               |   Short Press   | |
+|Reject        | Select + X               |   Short Press   | |
+|Face Wave     | Double Press Y           |   Short Press   | |
+|Right Kiss    | Double Press X           |   Short Press   | |
+|Clap          | Double Press A           |   Short Press   | |
+|Right Raise   | Double Presss B          |   Short Press   | |
+|Flex Left     | Double Press Left D Pad  |   Short Press   | |
+|Flex Right    | Double Press Right D Pad |   Short Press   | |
+|Flex Both Arms| Double Press Up D Pad    |   Short Press   | |
 
 
 
-# 5. Robot Shutdown
+# 6. Robot Shutdown
 Before Shutting down the R1 ensure it is in an open space with no obstacles around. 
 
 a) Long Press [L2 + X] on the remote control, the R1 will lie down in the inverse to the startup (Note: DO NOT turn off the standing lock otherwise the R1 Will Fall over).
@@ -152,14 +168,14 @@ d) Finally place the R1 back in its storage space or back onto its stand
 
 
 
-# 6. Sensors
+# 7. Sensors
 
-# 7. Onboard Computer
+# 8. Onboard Computer
 
-# 8. Network Setup
+# 9. Network Setup
 
-# 9. ROS2 Foxy Overview
+# 10. ROS2 Foxy Overview
 
-# 10. Setting up a Development Environment
+# 11. Setting up a Development Environment
 
-# 11. Unitree Overview
+# 12. Unitree Overview
